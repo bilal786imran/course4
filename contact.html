@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ExploreMore — Contact</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a class="brand" href="index.html">ExploreMore</a>
+      <button
+        id="nav-toggle-3"
+        class="nav-toggle"
+        aria-label="Toggle navigation"
+      >
+        ☰
+      </button>
+      <ul class="nav-links" id="nav-links-3">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <main class="container">
+      <section class="contact">
+        <h1>Contact Us</h1>
+        <p>If you have questions or suggestions, send us a message.</p>
+
+        <form
+          id="contactForm"
+          class="contact-form"
+          action="mailto:hello@example.com"
+          method="post"
+          enctype="text/plain"
+          onsubmit="return validateContactForm(event)"
+        >
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit">Send Email</button>
+        </form>
+
+        <p class="note">
+          (This form opens your email client via <code>mailto:</code>. For a
+          server-handled form you would replace the action with your endpoint.)
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2025 ExploreMore</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
